@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BAYOO STYLE — Mode Africaine Contemporaine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon">✦</span>
+        <span class="logo__text">BAYOO STYLE</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#accueil" class="nav__link active">Accueil</a></li>
+          <li><a href="#produits" class="nav__link">Produits</a></li>
+          <li><a href="#apropos" class="nav__link">À propos</a></li>
+          <li><a href="#temoignages" class="nav__link">Témoignages</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="accueil">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <p class="hero__tagline">Élégance &amp; Héritage</p>
+      <h1 class="hero__title">
+        L'Art de la Mode<br>
+        <em>Africaine</em>
+      </h1>
+      <p class="hero__subtitle">
+        Des créations uniques qui célèbrent la richesse des tissus,
+        des motifs et des savoir-faire ancestraux.
+      </p>
+      <a href="#produits" class="btn btn--gold">Découvrir la collection</a>
+    </div>
+    <div class="hero__scroll">
+      <span>Défiler</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section class="about" id="apropos">
+    <div class="container about__inner">
+      <div class="about__text">
+        <span class="section-label">Notre histoire</span>
+        <h2 class="section-title">L'élégance africaine,<br>réinventée</h2>
+        <p>
+          BAYOO STYLE est née d'une passion pour les textiles africains et le désir
+          de les sublimer dans des pièces contemporaines. Chaque vêtement
+          raconte une histoire — celle de nos artisans, de nos racines et
+          de notre vision du luxe accessible.
+        </p>
+      </div>
+      <div class="about__stats">
+        <div class="stat">
+          <span class="stat__number">150+</span>
+          <span class="stat__label">Créations uniques</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">12</span>
+          <span class="stat__label">Pays partenaires</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">8</span>
+          <span class="stat__label">Artisans certifiés</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produits -->
+  <section class="products" id="produits">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Collection 2026</span>
+        <h2 class="section-title">Nos Produits</h2>
+        <p class="section-desc">
+          Des pièces soigneusement sélectionnées, alliant tradition et modernité.
+        </p>
+      </div>
+
+      <div class="products__grid" id="productsGrid">
+        <!-- Produits injectés par JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Témoignages -->
+  <section class="testimonials" id="temoignages">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Ils nous font confiance</span>
+        <h2 class="section-title">Témoignages</h2>
+        <p class="section-desc">
+          Découvrez ce que nos clientes et clients pensent de BAYOO STYLE.
+        </p>
+      </div>
+
+      <div class="testimonials__grid" id="testimonialsGrid">
+        <!-- Témoignages injectés par JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--footer">
+          <span class="logo__icon">✦</span>
+          <span class="logo__text">BAYOO STYLE</span>
+        </a>
+        <p class="footer__tagline">
+          Mode africaine contemporaine — Paris &amp; Abidjan
+        </p>
+      </div>
+
+      <div class="footer__contacts">
+        <h3 class="footer__title">Contactez-nous</h3>
+        <ul class="footer__list">
+          <li>
+            <span class="footer__icon">📍</span>
+            42 Avenue des Champs-Élysées, 75008 Paris
+          </li>
+          <li>
+            <span class="footer__icon">📞</span>
+            <a href="tel:+33145678900">+33 1 45 67 89 00</a>
+          </li>
+          <li>
+            <span class="footer__icon">✉️</span>
+            <a href="mailto:contact@bayoostyle.fr">contact@bayoostyle.fr</a>
+          </li>
+          <li>
+            <span class="footer__icon">🕐</span>
+            Lun – Sam : 10h – 19h
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer__social">
+        <h3 class="footer__title">Suivez-nous</h3>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">Ig</a>
+          <a href="#" class="social-link" aria-label="Facebook">Fb</a>
+          <a href="#" class="social-link" aria-label="Pinterest">Pt</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 BAYOO STYLE. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
